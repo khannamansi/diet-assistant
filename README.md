@@ -4,7 +4,7 @@ An AI-powered diet and recipe assistant built with LangChain and OpenAI GPT-4o-m
 
 ## 🚀 Live Demo
 
-[Coming Soon — Streamlit Cloud]
+(https://diet-assistant.streamlit.app/)
 
 ## ✨ Features
 
